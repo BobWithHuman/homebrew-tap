@@ -1,8 +1,12 @@
 # BobWithHuman Homebrew tap
 
 ```sh
-brew install --cask bobwithhuman/tap/withhuman
+brew tap bobwithhuman/tap
+brew trust bobwithhuman/tap
+brew install --cask withhuman
 ```
+
+Homebrew asks for a tap outside its own to be trusted once (`brew trust`) before it installs from it.
 
 WithHuman watches the tool calls your AI coding agents (Claude Code, Codex, Cursor and others) make, and stops the ones you never asked for. The app carries its own engine.
 
