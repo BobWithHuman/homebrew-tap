@@ -7,7 +7,7 @@ cask "withhuman" do
   url "https://github.com/BobWithHuman/withhuman-core/releases/download/v#{version}/WithHuman-Personal_#{version}_#{arch}.dmg"
   name "WithHuman"
   desc "Stops the tool calls an AI coding agent makes that you never asked for"
-  homepage "https://bobwithhuman.github.io/"
+  homepage "https://withhuman.org/"
 
   livecheck do
     url :url
