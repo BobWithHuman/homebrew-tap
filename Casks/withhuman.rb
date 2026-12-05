@@ -1,10 +1,8 @@
 cask "withhuman" do
-  arch arm: "aarch64", intel: "x86_64"
+  version "1.0.4"
+  sha256 "fafe44af0ca69df67650ad6820f375e3ad913402338f880e678a4d1892d88000"
 
-  version "1.0.3"
-  sha256 arm: "8b082910cfde58dc4c6d68a31fe96429bf92b6b7ad77b6f7ab8f3f2b364756b2", intel: "59fd02ca61509f56d73a7884c070a483e64d96ec51d4cf19e969187cafd427d6"
-
-  url "https://github.com/BobWithHuman/withhuman-core/releases/download/v#{version}/WithHuman-Personal_#{version}_#{arch}.dmg"
+  url "https://github.com/BobWithHuman/withhuman-core/releases/download/v#{version}/WithHuman-Personal-AppleSilicon.dmg"
   name "WithHuman"
   desc "Stops the tool calls an AI coding agent makes that you never asked for"
   homepage "https://withhuman.org/"
@@ -15,9 +13,10 @@ cask "withhuman" do
   end
 
   auto_updates true
+  depends_on arch: :arm64
   depends_on macos: :big_sur
 
-  app "WithHuman Personal.app"
+  app "WithHuman.app"
 
   uninstall launchctl: "dev.withhuman.engine",
             quit:      "dev.withhuman.personal"
