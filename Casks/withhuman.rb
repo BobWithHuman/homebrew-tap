@@ -1,6 +1,6 @@
 cask "withhuman" do
-  version "1.0.8"
-  sha256 "50efde59e6272281f9ed4d24a045c84c852dd6fab2c1688c5bcfe300b710c794"
+  version "1.0.10"
+  sha256 "b9fe34e4482b4b13f8a27048fcfb85be4cb346f346434218184f5023f1598bad"
 
   url "https://github.com/BobWithHuman/withhuman-core/releases/download/v#{version}/WithHuman-Personal-AppleSilicon.dmg"
   name "WithHuman"
